@@ -1,5 +1,5 @@
-# NeuroDrift-ADHD🧠
-Cross-subject attention drift benchmark and closed-loop simulator built for reproducible ADHD based BCI evaluation.
+# Neurodrift-ADHD🧠
+This is a project for Cross-subject attention drift benchmark and closed-loop simulator built for reproducible ADHD based BCI evaluation.
 
 ## Core Concept
 When EEG-based attention decoders are transferred to unseen subjects, where do they break and can a lightweight closed-loop pacing policy reduce error bursts compared to static thresholds?
